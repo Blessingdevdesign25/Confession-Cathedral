@@ -14,7 +14,7 @@ export function useConfessions() {
     if (!isValidConfession(text)) return;
     
     const newConfession: Confession = {
-      id: crypto.randomUUID(),
+      id: typeof crypto !== 'undefined' && crypto.randomUUID ? crypto.randomUUID() : Math.random().toString(36).substring(2, 9),
       text: text.trim(),
       timestamp: Date.now(),
     };
