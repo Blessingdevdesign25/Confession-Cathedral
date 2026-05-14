@@ -23,13 +23,18 @@ export default function ConfessionForm({ onSubmit }: ConfessionFormProps) {
     }
   };
 
+  const handleChange = (e: React.ChangeEvent<HTMLTextAreaElement>) => {
+    setText(e.target.value);
+  };
+
   return (
     <form className={styles.form} onSubmit={handleSubmit}>
       <textarea
         className={`${styles.textarea} ${isOverLimit ? styles.errorBorder : ''}`}
         placeholder="Drop your truth here..."
+        aria-label="Write your confession anonymously"
         value={text}
-        onChange={(e) => setText(e.target.value)}
+        onChange={handleChange}
         onKeyDown={handleKeyDown}
       />
       <div className={styles.footer}>
