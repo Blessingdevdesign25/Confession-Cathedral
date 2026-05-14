@@ -1,4 +1,4 @@
-import React, { memo } from 'react';
+import { memo } from 'react';
 import { Confession } from '../../hooks/useConfessions';
 import styles from './ConfessionItem.module.css';
 
