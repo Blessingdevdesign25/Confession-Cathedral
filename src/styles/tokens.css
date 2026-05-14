@@ -1,0 +1,17 @@
+:root {
+  /* Backgrounds */
+  --cc-bg-base: #0a0a0a;         /* The abyss. True deep background. */
+  --cc-bg-surface: #121212;      /* Elevated surfaces, cards, or inputs. */
+  
+  /* Accents */
+  --cc-accent-gold: #c9a96e;     /* Candlelight gold. The single pop of color. */
+  --cc-accent-gold-dim: #8b7549; /* Muted gold for inactive states. */
+  --cc-accent-error: #8b2e2e;    /* Deep, soft red for the 280 character limit warning. */
+  
+  /* Text */
+  --cc-text-primary: #e0e0e0;    /* Soft white for main readability. */
+  --cc-text-secondary: #888888;  /* Dimmed gray for timestamps and placeholders. */
+  
+  /* Borders */
+  --cc-border-subtle: #222222;
+}

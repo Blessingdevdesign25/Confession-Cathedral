@@ -1,0 +1,66 @@
+.form {
+  background-color: var(--cc-bg-surface);
+  border: 1px solid var(--cc-border-subtle);
+  border-radius: 8px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.form:focus-within {
+  border-color: var(--cc-accent-gold);
+}
+
+.textarea {
+  width: 100%;
+  min-height: 120px;
+  resize: none;
+  color: var(--cc-text-primary);
+  font-size: 1.1rem;
+  line-height: 1.5;
+  outline: none;
+}
+
+.textarea::placeholder {
+  color: var(--cc-text-secondary);
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.counter {
+  font-size: 0.875rem;
+  color: var(--cc-text-secondary);
+  transition: color 0.3s ease;
+}
+
+.counter.error {
+  color: var(--cc-accent-error);
+}
+
+.submitBtn {
+  color: var(--cc-text-secondary);
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s ease;
+}
+
+.submitBtn:not(:disabled):hover {
+  color: var(--cc-accent-gold);
+}
+
+.submitBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.errorBorder {
+  border-color: var(--cc-accent-error) !important;
+}

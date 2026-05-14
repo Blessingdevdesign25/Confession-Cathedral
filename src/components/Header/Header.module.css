@@ -1,0 +1,19 @@
+.header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.title {
+  color: var(--cc-accent-gold);
+  font-size: 2.5rem;
+  letter-spacing: 0.05em;
+  margin: 0;
+}
+
+.subtitle {
+  color: var(--cc-text-secondary);
+  font-size: 1rem;
+  margin: 0;
+}

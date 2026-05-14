@@ -1,0 +1,16 @@
+.feed {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.feed > * + * {
+  border-top: 1px solid var(--cc-border-subtle);
+}
+
+.empty {
+  text-align: center;
+  padding: 4rem 0;
+  color: var(--cc-text-secondary);
+  font-style: italic;
+}
